@@ -1,0 +1,28 @@
+{
+  "status": "exploratory_name_match_measurement_agreement_only",
+  "eligible_metadata_models": 24,
+  "candidate_name_mappings": 74,
+  "excluded_ambiguous_gdsc_rows": 0,
+  "excluded_ambiguous_prism_rows": 40,
+  "matched_pairs": 1282,
+  "matched_models": 20,
+  "matched_compounds": 71,
+  "scored_compounds": 70,
+  "median_spearman": 0.20436016511867905,
+  "mean_spearman": 0.23649637048825228,
+  "limitations": "Names are not verified chemical identities. Shared cell lines are not independent patients. Assays differ. Not AI validation or clinical evidence.",
+  "local_tests": [
+    "ambiguous mapping exclusion: passed",
+    "redo precedence and unresolved duplicates: passed",
+    "real-data repeat identical: passed"
+  ],
+  "source_conflict": "BT474 GH1950_1treat_conditions.xlsx vs _v2.xlsx: nine proliferation-delay entries changed to zero; one parameter value differs and one negligible rounding difference. Exclude from future calibration pending source clarification.",
+  "input_sha256": {
+    "GDSC2_fitted_dose_response_27Oct23.xlsx": "0e99120a14a003dcbd3c27c020f1cfd35e38ee091067a2406f66c0d4dbc1c899",
+    "Model.csv": "a4cac376131b41aa10b60a075b11c80264bfa860a5509d22cde259c5e85867f8",
+    "secondary-screen-dose-response-curve-parameters.csv": "88d1013506e0cd6f191a51c5f3fdd3fb2be54f8afb4e19a5d1f8538e81fbfec8",
+    "secondary-screen-cell-line-info.csv": "b93436b5f4bcf5fd14589697be4ca8f99ffd99d639223080380bc514c3718d27",
+    "secondary-screen-readme.txt": "ed453e2bbaecff26cf923d8a69290f2c18fd7488d5a7d6903821980e6d49c99d",
+    "Drug-Response-Dynamics-Model-Calibration-main.zip": "446f953856e17e21998fb49d55a413ed7f22b142956b4488115a4f50946e4fff"
+  }
+}
