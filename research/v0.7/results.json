@@ -1,0 +1,59 @@
+{
+  "archive_sha256": "446f953856e17e21998fb49d55a413ed7f22b142956b4488115a4f50946e4fff",
+  "upstream_commit": "d854c6524c0a65d705924bc2f9ff69e1c3fee1b8",
+  "upstream_files_matched": 19,
+  "raw_experiments": 12,
+  "processed_workbooks": 69,
+  "processed_time_entries": 17797,
+  "matched_time_entries": 17797,
+  "fully_matched_time_grids": 69,
+  "control_horizon_hours": 230,
+  "control_validation": {
+    "folds": [
+      {
+        "held_out": "GH1818",
+        "training_groups": [
+          "GH1825",
+          "GH1909"
+        ],
+        "replicates": 6,
+        "test_observations": 336,
+        "logistic_macro_mae": 7.670296386565077,
+        "persistence_macro_mae": 14.774829685899519
+      },
+      {
+        "held_out": "GH1825",
+        "training_groups": [
+          "GH1818",
+          "GH1909"
+        ],
+        "replicates": 6,
+        "test_observations": 456,
+        "logistic_macro_mae": 9.091531274768363,
+        "persistence_macro_mae": 3.3356907267365394
+      },
+      {
+        "held_out": "GH1909",
+        "training_groups": [
+          "GH1818",
+          "GH1825"
+        ],
+        "replicates": 6,
+        "test_observations": 456,
+        "logistic_macro_mae": 1.6569509296511027,
+        "persistence_macro_mae": 10.132109019764984
+      }
+    ],
+    "experiment_macro_logistic_mae": 6.139592863661515,
+    "experiment_macro_persistence_mae": 9.41420981080035
+  },
+  "limitations": "Timestamp correspondence only; count transforms not reconciled. Untreated processed controls only; three held-out source groups, different cell lines. Continuous logistic baseline, not reproduction of treated models, efficacy or clinical evidence.",
+  "prism_structure_inventory": {
+    "rows": 701004,
+    "batch_ids": 1502,
+    "missing_structure_rows": 0,
+    "single_string_batch_ids": 1502,
+    "ambiguous_string_batch_ids": 0,
+    "status": "string_coverage_only_not_cross_assay_identity"
+  }
+}
