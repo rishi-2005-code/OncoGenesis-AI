@@ -1,0 +1,10 @@
+{
+  "upstream_commit": "d854c6524c0a65d705924bc2f9ff69e1c3fee1b8",
+  "additional_matched_git_blobs": {
+    "BT474-Conditions-Data/GH1825_UTCtrl_conditions.xlsx": "905471051638fd1211fc469f11545ee446c87192",
+    "MCF7-Conditions-Data/GH1818_UTCtrl_conditions.xlsx": "6906b538979eb45e3674f31687003db8777aa247",
+    "MDA-MB-231-Conditions-Data/GH1909_UTCtrl_conditions.xlsx": "a6b62a0ae2c6fee4414ec328f07773eb75d80aed"
+  },
+  "cumulative_selected_files_matched": 22,
+  "limitations": "Selected source files only. All archive members and other databases not independently authenticated."
+}
