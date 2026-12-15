@@ -1,0 +1,38 @@
+{
+  "status": "Source registry only; no newly acquired measurements",
+  "sources": [
+    {
+      "id": "brock_dynamics",
+      "url": "https://github.com/brocklab/Drug-Response-Dynamics-Model-Calibration",
+      "paper": "https://doi.org/10.1371/journal.pcbi.1009104",
+      "status": "pending download, commit pin and provenance review"
+    },
+    {
+      "id": "prism",
+      "url": "https://depmap.org/repurposing/",
+      "status": "pending secondary-screen data and audited compound/cell-line crosswalk"
+    },
+    {
+      "id": "pannuke",
+      "url": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke/",
+      "status": "pending original folds, annotations and slide-level split verification"
+    },
+    {
+      "id": "nonmalignant_comparison",
+      "url": "https://doi.org/10.1038/s41467-024-51611-3",
+      "status": "pending original source data and comparable conditions audit"
+    },
+    {
+      "id": "depmap_crispr",
+      "url": "https://depmap.org/portal/data_page/",
+      "release": "24Q2",
+      "file": "CRISPRGeneEffect.csv",
+      "status": "pending acquisition, release and model metadata checks"
+    },
+    {
+      "id": "hms_lincs",
+      "url": "https://lincs.hms.harvard.edu/db/datasets/",
+      "status": "seven local original workbooks previously fingerprinted; reader and source schema audit pending"
+    }
+  ]
+}
