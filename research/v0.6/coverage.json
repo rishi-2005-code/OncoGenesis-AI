@@ -1,0 +1,46 @@
+{
+  "status": "local_data_coverage_audit_only",
+  "genomics": {
+    "metadata_rows": 1959,
+    "expression_profiles": 1517,
+    "gene_features": 19193,
+    "matched_metadata_profiles": 1517,
+    "breast_metadata_rows": 97,
+    "breast_expression_profiles": 67
+  },
+  "longitudinal": {
+    "original_trajectories": 648,
+    "excluded_trajectories": 12,
+    "excluded_experiment": "BT474/GH1950_1treat",
+    "eligible_trajectories": 636,
+    "eligible_workbook_pairs": 68,
+    "recorded_values": 170258,
+    "post_final_treatment_values": 137990,
+    "by_cell_line": {
+      "BT474": 216,
+      "MCF7": 228,
+      "MDA-MB-231": 192
+    }
+  },
+  "source_recovery_labels": {
+    "BT474": {
+      "recovery_label_1": 177,
+      "recovery_label_0": 39
+    },
+    "MCF7": {
+      "recovery_label_1": 148,
+      "recovery_label_0": 80
+    },
+    "MDA-MB-231": {
+      "recovery_label_1": 132,
+      "recovery_label_0": 60
+    }
+  },
+  "input_sha256": {
+    "Model.csv": "a4cac376131b41aa10b60a075b11c80264bfa860a5509d22cde259c5e85867f8",
+    "OmicsExpressionProteinCodingGenesTPMLogp1.csv": "39eff342bbbbe0a40208545e93a69cc85a945899592f9d683f87e3b2bb121670",
+    "Drug-Response-Dynamics-Model-Calibration-main.zip": "446f953856e17e21998fb49d55a413ed7f22b142956b4488115a4f50946e4fff",
+    "OncoGenesis-v0.5-data-audit.zip": "1f6dc1530fa3130a522c5662bec2030bb7653084d08e89452a04194da1b84052"
+  },
+  "limitations": "Local continuity and inventory coverage only. Expression is not genetic dependency. Recovery annotations are not independently validated resistance. No therapeutic recommendations or new model fitting."
+}
