@@ -1,0 +1,25 @@
+{
+  "upstream_commit": "d854c6524c0a65d705924bc2f9ff69e1c3fee1b8",
+  "upstream_repo": "https://github.com/brocklab/Drug-Response-Dynamics-Model-Calibration",
+  "git_blobs": {
+    "README.md": "ecb67cc76a041c86df2d3620c9e06dccfc616193",
+    "Raw Data/BT474_Drug_Concentration.xlsx": "85d31bec62399f9fd8738888ca90827289188a80",
+    "Raw Data/MDA-MB-231_Serial_Treatment.xlsx": "93d88e20d60226e6349b812e67e2779bdf1bf7dd",
+    "Raw Data/MCF7_Inter-Treatment_Interval_pt2.xlsx": "5f189bf539988fc399b1af98807f66b407c25d8b",
+    "Raw Data/MCF7_Serial_Treatment.xlsx": "ddf77b4d1f3d1e508c7e8b0f3beb9ee82671eb9d",
+    "Raw Data/MDA-MB-231_Inter-Treatment_Interval_pt1.xlsx": "558a8c76b9f9bad03378dc93e24c38d33e31d0fc",
+    "Raw Data/BT474_Serial_Treatment.xlsx": "677fe8b6450bf9508e9351efa93be99653e79fa6",
+    "Raw Data/BT474_Inter-Treatment_Interval_pt1.xlsx": "dfb601594efe01fadfaff58abe1c9dad1de8944c",
+    "Raw Data/MDA-MB-231_Drug_Concentration.xlsx": "64c9ae9d8846f632232b0013b92433b5bfdb7342",
+    "Raw Data/MCF7_Drug_Concentration.xlsx": "2e9084664ff616297207862e0b8c87ab221e9ee0",
+    "Raw Data/BT474_Inter-Treatment_Interval_pt2.xlsx": "bf0b5c9d8ccf57c8c89a6f3fa40c5c389566337e",
+    "Raw Data/MDA-MB-231_Inter-Treatment_Interval_pt2.xlsx": "9c75c0031c6f1bb1a87f35e764b39da2c94248bd",
+    "Raw Data/MCF7_Inter-Treatment_Interval_pt1.xlsx": "5d24e0ebdafa001906057237151811eb1466a5c8",
+    "MDA-MB-231-Cell-Count-Data/GH1909_UTCtrl_working_mod_8_22.xlsx": "eac8aa8f2e120ada0ff005db5056db85fde0bcf7",
+    "BT474-Cell-Count-Data/GH1825_UTCtrl_working_mod_8_22.xlsx": "e96154d7b294e5a647b6c83e5e840da4954fda58",
+    "MCF7-Cell-Count-Data/GH1818_UTCtrl_working_mod_6_15.xlsx": "09ff2d8dc6ab1b27e94af6e55be47119f6c6538c",
+    "Model-Calibration-and-Validation-Scripts/logistic_growth.m": "4313ed6a2f304322c0a5ee4e9db6e73efd9c8dbb",
+    "Model-Calibration-and-Validation-Scripts/Calibrate_Growth_Models.m": "82d48e15a2d3e17fc533edcc6f66cf837b4435b6",
+    "Model-Calibration-and-Validation-Scripts/Leave_One_Out_Validation_vary_t_r.m": "c74b3f169bcc838fc5658d366c1c387857af4421"
+  }
+}
