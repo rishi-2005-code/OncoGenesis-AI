@@ -1,0 +1,33 @@
+{
+  "base_commit": "3b3a699f970a10a78cd45eec46e038c06825aafb",
+  "reports": {
+    "internal": {
+      "path": "research/v0.4/metrics.json",
+      "git_blob": "868c88f26e40de7543f6b0cc97fd5ecd275617d8"
+    },
+    "coverage": {
+      "path": "research/v0.6/coverage.json",
+      "git_blob": "aa4cb63c0fedf0adfe7dc89350b66a737a3b839a"
+    },
+    "controls": {
+      "path": "research/v0.7/results.json",
+      "git_blob": "69bdb19e95ce6450c6b0531c93a628e7455ea2eb"
+    },
+    "lincs": {
+      "path": "research/v0.8/lincs_inventory.json",
+      "git_blob": "911c9f8c5b252f22758c9a255361e050ff4bec81"
+    },
+    "recovery": {
+      "path": "research/v0.9/input_recovery.json",
+      "git_blob": "17b10bdf99b71063cc4d6e3a3925cb68f011fb8e"
+    },
+    "external": {
+      "path": "research/v0.10/results.json",
+      "git_blob": "703206da3ac69887de2d60f4efa504b3b11f301a"
+    },
+    "longitudinal": {
+      "path": "research/v0.11/results.json",
+      "git_blob": "e4c04c2e9815ecab257165a63b4ec494243d8113"
+    }
+  }
+}

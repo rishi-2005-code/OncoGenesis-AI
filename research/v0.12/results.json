@@ -1,0 +1,160 @@
+{
+  "status": "committed_aggregate_evidence_audit_only",
+  "checks": [
+    {
+      "name": "internal prediction count continuity",
+      "passed": true
+    },
+    {
+      "name": "internal error continuity",
+      "passed": true
+    },
+    {
+      "name": "internal interval continuity",
+      "passed": true
+    },
+    {
+      "name": "cross-assay coverage bounds",
+      "passed": true
+    },
+    {
+      "name": "cross-assay correlation bounds",
+      "passed": true
+    },
+    {
+      "name": "structure metadata continuity",
+      "passed": true
+    },
+    {
+      "name": "recovered input fingerprint continuity",
+      "passed": true
+    },
+    {
+      "name": "genomic coverage continuity",
+      "passed": true
+    },
+    {
+      "name": "longitudinal counts continuity",
+      "passed": true
+    },
+    {
+      "name": "longitudinal source continuity",
+      "passed": true
+    },
+    {
+      "name": "longitudinal numerical correspondence bounds",
+      "passed": true
+    },
+    {
+      "name": "longitudinal split accounting",
+      "passed": true
+    },
+    {
+      "name": "LINCS inventory row accounting",
+      "passed": true
+    },
+    {
+      "name": "control group separation declarations",
+      "passed": true
+    },
+    {
+      "name": "control reported means",
+      "passed": true
+    }
+  ],
+  "internal": {
+    "relative_mae_reduction": 0.02129079578754345,
+    "conditional_interval": [
+      -0.006648137615769863,
+      0.05031421892685524
+    ],
+    "interval_includes_zero": true
+  },
+  "controls": {
+    "groups": 3,
+    "replicates": 18,
+    "fold_differences": [
+      {
+        "experiment": "GH1818",
+        "baseline_minus_logistic": 7.104533299334442
+      },
+      {
+        "experiment": "GH1825",
+        "baseline_minus_logistic": -5.7558405480318235
+      },
+      {
+        "experiment": "GH1909",
+        "baseline_minus_logistic": 8.475158090113881
+      }
+    ],
+    "mean_difference": 3.274616947138833,
+    "groups_improved": 2,
+    "leave_one_group_out_summary_sensitivity": [
+      {
+        "excluded_from_summary": "GH1818",
+        "mean_difference": 1.3596587710410288
+      },
+      {
+        "excluded_from_summary": "GH1825",
+        "mean_difference": 7.789845694724161
+      },
+      {
+        "excluded_from_summary": "GH1909",
+        "mean_difference": 0.6743463756513091
+      }
+    ],
+    "interpretation": "Descriptive sensitivity of already fitted fold summaries, not a refit, confidence interval or independent validation."
+  },
+  "cross_assay": {
+    "scored_compounds": 49,
+    "scored_pairs": 858,
+    "models": 20,
+    "median_correlations": {
+      "pca5_ridge": 0.10049019607843139,
+      "median": -0.028627309611311033,
+      "LN_IC50": 0.19548872180451127
+    },
+    "higher_correlation_count": 34,
+    "confidence_interval": null,
+    "reason": "Aggregate summaries do not preserve paired cell/compound observations or their dependence; uncertainty is not estimable from these summaries alone."
+  },
+  "lincs": {
+    "rows": 56254,
+    "finite": 56254,
+    "missing_identifiers": 2782
+  },
+  "limitations": "Consistency of existing committed summaries only. No new raw-data run, new model training, independent scientific verification or therapeutic inference.",
+  "source_manifest": {
+    "base_commit": "3b3a699f970a10a78cd45eec46e038c06825aafb",
+    "reports": {
+      "internal": {
+        "path": "research/v0.4/metrics.json",
+        "git_blob": "868c88f26e40de7543f6b0cc97fd5ecd275617d8"
+      },
+      "coverage": {
+        "path": "research/v0.6/coverage.json",
+        "git_blob": "aa4cb63c0fedf0adfe7dc89350b66a737a3b839a"
+      },
+      "controls": {
+        "path": "research/v0.7/results.json",
+        "git_blob": "69bdb19e95ce6450c6b0531c93a628e7455ea2eb"
+      },
+      "lincs": {
+        "path": "research/v0.8/lincs_inventory.json",
+        "git_blob": "911c9f8c5b252f22758c9a255361e050ff4bec81"
+      },
+      "recovery": {
+        "path": "research/v0.9/input_recovery.json",
+        "git_blob": "17b10bdf99b71063cc4d6e3a3925cb68f011fb8e"
+      },
+      "external": {
+        "path": "research/v0.10/results.json",
+        "git_blob": "703206da3ac69887de2d60f4efa504b3b11f301a"
+      },
+      "longitudinal": {
+        "path": "research/v0.11/results.json",
+        "git_blob": "e4c04c2e9815ecab257165a63b4ec494243d8113"
+      }
+    }
+  }
+}
