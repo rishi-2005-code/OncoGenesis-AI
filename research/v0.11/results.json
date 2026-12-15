@@ -1,0 +1,246 @@
+{
+  "status": "direct_copy_audit_only",
+  "archive_sha256": "446f953856e17e21998fb49d55a413ed7f22b142956b4488115a4f50946e4fff",
+  "inventory_sha256": "1f6dc1530fa3130a522c5662bec2030bb7653084d08e89452a04194da1b84052",
+  "raw_source_groups": 12,
+  "processed_workbooks": 69,
+  "trajectories": 648,
+  "observations": 173633,
+  "trajectories_matching_any_single_raw_well": 0,
+  "points_equal_to_any_raw_well_at_same_time": 122803,
+  "eligible_trajectories": 636,
+  "excluded_experiment": "GH1950_1treat",
+  "group_counts": {
+    "GH1908": 48,
+    "GH1907": 24,
+    "GH1909": 60,
+    "GH2003": 60,
+    "GH1919": 60,
+    "GH1825": 60,
+    "GH1920": 48,
+    "GH1950": 48,
+    "GH1818": 60,
+    "GH1910": 48,
+    "GH1911": 60,
+    "GH1915": 60
+  },
+  "proposed_group_holdout_plan": [
+    {
+      "held_out": "GH1818",
+      "training_groups": [
+        "GH1825",
+        "GH1907",
+        "GH1908",
+        "GH1909",
+        "GH1910",
+        "GH1911",
+        "GH1915",
+        "GH1919",
+        "GH1920",
+        "GH1950",
+        "GH2003"
+      ],
+      "held_out_trajectories": 60,
+      "training_trajectories": 576
+    },
+    {
+      "held_out": "GH1825",
+      "training_groups": [
+        "GH1818",
+        "GH1907",
+        "GH1908",
+        "GH1909",
+        "GH1910",
+        "GH1911",
+        "GH1915",
+        "GH1919",
+        "GH1920",
+        "GH1950",
+        "GH2003"
+      ],
+      "held_out_trajectories": 60,
+      "training_trajectories": 576
+    },
+    {
+      "held_out": "GH1907",
+      "training_groups": [
+        "GH1818",
+        "GH1825",
+        "GH1908",
+        "GH1909",
+        "GH1910",
+        "GH1911",
+        "GH1915",
+        "GH1919",
+        "GH1920",
+        "GH1950",
+        "GH2003"
+      ],
+      "held_out_trajectories": 24,
+      "training_trajectories": 612
+    },
+    {
+      "held_out": "GH1908",
+      "training_groups": [
+        "GH1818",
+        "GH1825",
+        "GH1907",
+        "GH1909",
+        "GH1910",
+        "GH1911",
+        "GH1915",
+        "GH1919",
+        "GH1920",
+        "GH1950",
+        "GH2003"
+      ],
+      "held_out_trajectories": 48,
+      "training_trajectories": 588
+    },
+    {
+      "held_out": "GH1909",
+      "training_groups": [
+        "GH1818",
+        "GH1825",
+        "GH1907",
+        "GH1908",
+        "GH1910",
+        "GH1911",
+        "GH1915",
+        "GH1919",
+        "GH1920",
+        "GH1950",
+        "GH2003"
+      ],
+      "held_out_trajectories": 60,
+      "training_trajectories": 576
+    },
+    {
+      "held_out": "GH1910",
+      "training_groups": [
+        "GH1818",
+        "GH1825",
+        "GH1907",
+        "GH1908",
+        "GH1909",
+        "GH1911",
+        "GH1915",
+        "GH1919",
+        "GH1920",
+        "GH1950",
+        "GH2003"
+      ],
+      "held_out_trajectories": 48,
+      "training_trajectories": 588
+    },
+    {
+      "held_out": "GH1911",
+      "training_groups": [
+        "GH1818",
+        "GH1825",
+        "GH1907",
+        "GH1908",
+        "GH1909",
+        "GH1910",
+        "GH1915",
+        "GH1919",
+        "GH1920",
+        "GH1950",
+        "GH2003"
+      ],
+      "held_out_trajectories": 60,
+      "training_trajectories": 576
+    },
+    {
+      "held_out": "GH1915",
+      "training_groups": [
+        "GH1818",
+        "GH1825",
+        "GH1907",
+        "GH1908",
+        "GH1909",
+        "GH1910",
+        "GH1911",
+        "GH1919",
+        "GH1920",
+        "GH1950",
+        "GH2003"
+      ],
+      "held_out_trajectories": 60,
+      "training_trajectories": 576
+    },
+    {
+      "held_out": "GH1919",
+      "training_groups": [
+        "GH1818",
+        "GH1825",
+        "GH1907",
+        "GH1908",
+        "GH1909",
+        "GH1910",
+        "GH1911",
+        "GH1915",
+        "GH1920",
+        "GH1950",
+        "GH2003"
+      ],
+      "held_out_trajectories": 60,
+      "training_trajectories": 576
+    },
+    {
+      "held_out": "GH1920",
+      "training_groups": [
+        "GH1818",
+        "GH1825",
+        "GH1907",
+        "GH1908",
+        "GH1909",
+        "GH1910",
+        "GH1911",
+        "GH1915",
+        "GH1919",
+        "GH1950",
+        "GH2003"
+      ],
+      "held_out_trajectories": 48,
+      "training_trajectories": 588
+    },
+    {
+      "held_out": "GH1950",
+      "training_groups": [
+        "GH1818",
+        "GH1825",
+        "GH1907",
+        "GH1908",
+        "GH1909",
+        "GH1910",
+        "GH1911",
+        "GH1915",
+        "GH1919",
+        "GH1920",
+        "GH2003"
+      ],
+      "held_out_trajectories": 48,
+      "training_trajectories": 588
+    },
+    {
+      "held_out": "GH2003",
+      "training_groups": [
+        "GH1818",
+        "GH1825",
+        "GH1907",
+        "GH1908",
+        "GH1909",
+        "GH1910",
+        "GH1911",
+        "GH1915",
+        "GH1919",
+        "GH1920",
+        "GH1950"
+      ],
+      "held_out_trajectories": 60,
+      "training_trajectories": 576
+    }
+  ],
+  "limitations": "Direct numerical equality only; point matches do not identify wells. No preprocessing transformation inferred. Group split plan not model evaluation."
+}
