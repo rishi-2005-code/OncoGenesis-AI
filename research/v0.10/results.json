@@ -1,0 +1,59 @@
+{
+  "status": "exploratory_structure_matched_cross_assay_evaluation",
+  "input_fingerprints": {
+    "GDSC2_fitted_dose_response_27Oct23.xlsx": "0e99120a14a003dcbd3c27c020f1cfd35e38ee091067a2406f66c0d4dbc1c899",
+    "Model.csv": "a4cac376131b41aa10b60a075b11c80264bfa860a5509d22cde259c5e85867f8",
+    "OmicsExpressionProteinCodingGenesTPMLogp1.csv": "39eff342bbbbe0a40208545e93a69cc85a945899592f9d683f87e3b2bb121670",
+    "secondary-screen-dose-response-curve-parameters.csv": "88d1013506e0cd6f191a51c5f3fdd3fb2be54f8afb4e19a5d1f8538e81fbfec8",
+    "secondary-screen-cell-line-info.csv": "b93436b5f4bcf5fd14589697be4ca8f99ffd99d639223080380bc514c3718d27",
+    "secondary-screen-readme.txt": "ed453e2bbaecff26cf923d8a69290f2c18fd7488d5a7d6903821980e6d49c99d",
+    "screened_compounds_rel_8.5_inchi.csv": "16fb779bf55a0171ef388d1764d074db28c12e3e28ddc74516816dfd2568061d",
+    "CRISPRGeneEffect.csv": "d155149181308f8e16b6a4677cde3e5af1ddef68ada1947486ae8c0bcb231452"
+  },
+  "frozen_blob": "85e89a65c9739255c997185f1651fdf620b1f876",
+  "internal_predictions": 12068,
+  "internal_pca_ridge": {
+    "mae": 1.0342039923653534,
+    "delta_vs_median": 0.022498026900473533,
+    "conditional_cluster_ci95": [
+      -0.006648137615769835,
+      0.05031421892685511
+    ]
+  },
+  "chemical_coverage": {
+    "resolved_batches": 1464,
+    "exact_key_pairs": 273,
+    "one_to_one_pairs": 116
+  },
+  "cross_assay": {
+    "matched_pairs": 859,
+    "models": 20,
+    "patient_groups": 20,
+    "matched_compound_ids": 50,
+    "eligible_metadata_models": 24,
+    "ambiguous_prism_rows_excluded": 38,
+    "scored_compounds": 49,
+    "scored_pairs": 858,
+    "median_spearman": {
+      "pca5_ridge": 0.10049019607843139,
+      "median": -0.028627309611311033,
+      "LN_IC50": 0.19548872180451127
+    },
+    "mean_spearman": {
+      "pca5_ridge": 0.10834093708151825,
+      "median": -0.03766967708790361,
+      "LN_IC50": 0.21963116825483472
+    },
+    "median_paired_delta_vs_fold_median": 0.17549511942324134,
+    "compounds_with_higher_correlation": 34
+  },
+  "genomic_coverage": {
+    "expression_models": 1517,
+    "expression_genes": 19193,
+    "crispr_models": 1150,
+    "crispr_genes": 18443,
+    "shared_models": 1066,
+    "shared_breast_models": 47
+  },
+  "limitations": "Shared cell models, different response endpoints. Exploratory retrospective comparison, not independent patient validation. Fold-median scores vary by fold. No clinical inference or gene-level dependency inference."
+}
