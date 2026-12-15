@@ -1,0 +1,289 @@
+{
+  "status": "cached_data_inventory_only",
+  "files": [
+    {
+      "filename": "Screen20245_LJP-8.xls",
+      "sha256": "4d3190109a9873c3254c28380f87b616fa78e6aa13675d45c2881ba7cda3e254",
+      "reader_version": "2.0.0",
+      "sheets": [
+        {
+          "name": "Meta",
+          "rows_including_header": 20,
+          "columns": 2
+        },
+        {
+          "name": "Data Columns",
+          "rows_including_header": 16,
+          "columns": 16
+        },
+        {
+          "name": "Data",
+          "rows_including_header": 13357,
+          "columns": 18
+        },
+        {
+          "name": "Sheet2",
+          "rows_including_header": 12421,
+          "columns": 6
+        }
+      ],
+      "data_rows": 13356,
+      "finite_gr_rows": 13356,
+      "missing_or_nonnumeric_gr_rows": 0,
+      "missing_identifier_rows": 936,
+      "distinct_cell_ids": 6,
+      "distinct_compound_batch_ids": 107,
+      "timepoints": {
+        "72.0": 13356
+      },
+      "time_units": {
+        "hr": 13356
+      },
+      "gr_column": "Normalized Growth Rate Inhibition Value",
+      "aggregation_level": "replicate"
+    },
+    {
+      "filename": "Screen20246_LJP-9.xls",
+      "sha256": "9c973ef662cf4f72174197a02ca28ef6cbf67fe6ea31fa29504579d326445152",
+      "reader_version": "2.0.0",
+      "sheets": [
+        {
+          "name": "Meta",
+          "rows_including_header": 20,
+          "columns": 2
+        },
+        {
+          "name": "Data Columns",
+          "rows_including_header": 16,
+          "columns": 16
+        },
+        {
+          "name": "Data",
+          "rows_including_header": 12983,
+          "columns": 18
+        },
+        {
+          "name": "Sheet2",
+          "rows_including_header": 12421,
+          "columns": 6
+        }
+      ],
+      "data_rows": 12982,
+      "finite_gr_rows": 12982,
+      "missing_or_nonnumeric_gr_rows": 0,
+      "missing_identifier_rows": 910,
+      "distinct_cell_ids": 6,
+      "distinct_compound_batch_ids": 107,
+      "timepoints": {
+        "72.0": 12982
+      },
+      "time_units": {
+        "hr": 12982
+      },
+      "gr_column": "Normalized Growth Rate Inhibition Value",
+      "aggregation_level": "replicate"
+    },
+    {
+      "filename": "Screen20247_LJP-10.xls",
+      "sha256": "ae8cbe3e814195ea9e615e4ac8e8a7d224d500d136fde9e80caccaf5d778f20f",
+      "reader_version": "2.0.0",
+      "sheets": [
+        {
+          "name": "Meta",
+          "rows_including_header": 20,
+          "columns": 2
+        },
+        {
+          "name": "Data Columns",
+          "rows_including_header": 16,
+          "columns": 16
+        },
+        {
+          "name": "Data",
+          "rows_including_header": 13357,
+          "columns": 18
+        },
+        {
+          "name": "Sheet2",
+          "rows_including_header": 108,
+          "columns": 6
+        }
+      ],
+      "data_rows": 13356,
+      "finite_gr_rows": 13356,
+      "missing_or_nonnumeric_gr_rows": 0,
+      "missing_identifier_rows": 936,
+      "distinct_cell_ids": 6,
+      "distinct_compound_batch_ids": 107,
+      "timepoints": {
+        "72.0": 13356
+      },
+      "time_units": {
+        "hr": 13356
+      },
+      "gr_column": "Normalized Growth Rate Inhibition Value",
+      "aggregation_level": "replicate"
+    },
+    {
+      "filename": "Screen20248_LJP-11.xls",
+      "sha256": "5ffeda699852a90552f150d707c0f6ba6aa375fcc57d76167f9cf1d3a53e3907",
+      "reader_version": "2.0.0",
+      "sheets": [
+        {
+          "name": "Meta",
+          "rows_including_header": 20,
+          "columns": 2
+        },
+        {
+          "name": "Data Columns",
+          "rows_including_header": 16,
+          "columns": 14
+        },
+        {
+          "name": "Data",
+          "rows_including_header": 4141,
+          "columns": 16
+        },
+        {
+          "name": "Sheet2",
+          "rows_including_header": 108,
+          "columns": 6
+        }
+      ],
+      "data_rows": 4140,
+      "finite_gr_rows": 4140,
+      "missing_or_nonnumeric_gr_rows": 0,
+      "missing_identifier_rows": 0,
+      "distinct_cell_ids": 6,
+      "distinct_compound_batch_ids": 107,
+      "timepoints": {
+        "72.0": 4140
+      },
+      "time_units": {
+        "hr": 4140
+      },
+      "gr_column": "Mean Normalized Growth Rate Inhibition Value",
+      "aggregation_level": "summary"
+    },
+    {
+      "filename": "Screen20249_LJP-12.xls",
+      "sha256": "70650d60e4598b8a841155c1523526df048467ebe6eb105f751b2bf69ab17954",
+      "reader_version": "2.0.0",
+      "sheets": [
+        {
+          "name": "Meta",
+          "rows_including_header": 20,
+          "columns": 2
+        },
+        {
+          "name": "Data Columns",
+          "rows_including_header": 16,
+          "columns": 14
+        },
+        {
+          "name": "Data",
+          "rows_including_header": 4141,
+          "columns": 16
+        },
+        {
+          "name": "Sheet2",
+          "rows_including_header": 108,
+          "columns": 6
+        }
+      ],
+      "data_rows": 4140,
+      "finite_gr_rows": 4140,
+      "missing_or_nonnumeric_gr_rows": 0,
+      "missing_identifier_rows": 0,
+      "distinct_cell_ids": 6,
+      "distinct_compound_batch_ids": 107,
+      "timepoints": {
+        "72.0": 4140
+      },
+      "time_units": {
+        "hr": 4140
+      },
+      "gr_column": "Mean Normalized Growth Rate Inhibition Value",
+      "aggregation_level": "summary"
+    },
+    {
+      "filename": "Screen20250_LJP-13.xls",
+      "sha256": "a32f911155e7afb045b1140e097952bd37fcc3214eb81d7dcd93126012a0ef1b",
+      "reader_version": "2.0.0",
+      "sheets": [
+        {
+          "name": "Meta",
+          "rows_including_header": 20,
+          "columns": 2
+        },
+        {
+          "name": "Data Columns",
+          "rows_including_header": 16,
+          "columns": 14
+        },
+        {
+          "name": "Data",
+          "rows_including_header": 4141,
+          "columns": 16
+        },
+        {
+          "name": "Sheet2",
+          "rows_including_header": 108,
+          "columns": 6
+        }
+      ],
+      "data_rows": 4140,
+      "finite_gr_rows": 4140,
+      "missing_or_nonnumeric_gr_rows": 0,
+      "missing_identifier_rows": 0,
+      "distinct_cell_ids": 6,
+      "distinct_compound_batch_ids": 107,
+      "timepoints": {
+        "72.0": 4140
+      },
+      "time_units": {
+        "hr": 4140
+      },
+      "gr_column": "Mean Normalized Growth Rate Inhibition Value",
+      "aggregation_level": "summary"
+    },
+    {
+      "filename": "Screen20251_LJP-14.xls",
+      "sha256": "ebb2f07a60cb2c3052f18f5809e88c9f90e2289c4c71bb3833db807566265a26",
+      "reader_version": "2.0.0",
+      "sheets": [
+        {
+          "name": "Meta",
+          "rows_including_header": 20,
+          "columns": 2
+        },
+        {
+          "name": "Data Columns",
+          "rows_including_header": 16,
+          "columns": 11
+        },
+        {
+          "name": "Data",
+          "rows_including_header": 4141,
+          "columns": 17
+        },
+        {
+          "name": "Sheet2",
+          "rows_including_header": 108,
+          "columns": 6
+        }
+      ],
+      "data_rows": 4140,
+      "finite_gr_rows": 4140,
+      "missing_or_nonnumeric_gr_rows": 0,
+      "missing_identifier_rows": 0,
+      "distinct_cell_ids": 6,
+      "distinct_compound_batch_ids": 107,
+      "timepoints": {},
+      "time_units": {},
+      "gr_column": "Mean Normalized Growth Rate Inhibition Value",
+      "aggregation_level": "summary"
+    }
+  ],
+  "limitations": "Replicate and summary rows overlap; do not pool as independent observations. No recalculation, compound matching, ranking, or efficacy inference."
+}
