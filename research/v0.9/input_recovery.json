@@ -1,0 +1,36 @@
+{
+  "status": "restored_input_continuity_and_metadata_coverage",
+  "inputs": {
+    "secondary-screen-dose-response-curve-parameters(1).csv": {
+      "bytes": 264340589,
+      "sha256": "88d1013506e0cd6f191a51c5f3fdd3fb2be54f8afb4e19a5d1f8538e81fbfec8",
+      "matches_prior": true,
+      "rows": 701004
+    },
+    "OmicsExpressionProteinCodingGenesTPMLogp1(1).csv": {
+      "bytes": 460868099,
+      "sha256": "39eff342bbbbe0a40208545e93a69cc85a945899592f9d683f87e3b2bb121670",
+      "matches_prior": true,
+      "rows": 1517,
+      "genes": 19193,
+      "malformed_rows": 0,
+      "duplicate_model_ids": 0
+    }
+  },
+  "chemical_metadata": {
+    "rdkit_version": "2025.09.4",
+    "prism_batch_ids": 1502,
+    "resolved_batch_ids": 1464,
+    "exact_full_inchikey_pairs": 273,
+    "unambiguous_one_to_one_pairs": 116,
+    "limitations": "Full InChIKey metadata equality, not purity or assay equivalence. Counts refer to full annotation, not necessarily GDSC2 evaluated pairs."
+  },
+  "genomic_coverage": {
+    "crispr_models": 1150,
+    "shared_expression_crispr_models": 1066,
+    "shared_breast_lineage_models": 47,
+    "expression_breast_lineage_models": 67,
+    "crispr_breast_lineage_models": 51
+  },
+  "limitations": "Restored copies match historical local fingerprints, not independent publisher authentication. Historical incomplete copies remain quarantined. No new external predictive evaluation, therapeutic findings, or gene-level dependency inference."
+}
