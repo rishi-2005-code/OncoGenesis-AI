@@ -1,0 +1,42 @@
+{
+  "dataset": "UCI Breast Cancer Wisconsin (Diagnostic)",
+  "doi": "10.24432/C5DW2B",
+  "source": "Real measured FNA-derived nuclear features, bundled sklearn copy",
+  "license": "CC BY 4.0 (UCI)",
+  "data_sha256": "b8094a88331cff40122d4ad3515ef012f174681f5c20476024ea192f26ddda3c",
+  "samples": 569,
+  "malignant": 212,
+  "benign": 357,
+  "features": 30,
+  "validation": "5-fold stratified OOF; fixed models and threshold 0.5; internal only",
+  "sklearn": "1.8.0",
+  "models": {
+    "logistic": {
+      "roc_auc": 0.9946884414143015,
+      "average_precision": 0.9934101522674211,
+      "accuracy": 0.9736379613356766,
+      "balanced_accuracy": 0.9674964325352783,
+      "sensitivity": 0.9433962264150944,
+      "specificity": 0.9915966386554622,
+      "brier": 0.02004531383294642,
+      "tn": 354,
+      "fp": 3,
+      "fn": 12,
+      "tp": 200
+    },
+    "prevalence_baseline": {
+      "roc_auc": 0.4954944241847683,
+      "average_precision": 0.37032362861553425,
+      "accuracy": 0.6274165202108963,
+      "balanced_accuracy": 0.5,
+      "sensitivity": 0,
+      "specificity": 1,
+      "brier": 0.23377383587694586,
+      "tn": 357,
+      "fp": 0,
+      "fn": 212,
+      "tp": 0
+    }
+  },
+  "limitations": "Mass-level classification from engineered nuclear features; not individual cell detection, external validation, drug effectiveness or cure-time evidence."
+}
