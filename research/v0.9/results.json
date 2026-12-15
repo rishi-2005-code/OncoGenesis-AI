@@ -1,0 +1,61 @@
+{
+  "integrity": {
+    "Model.csv": {
+      "expected_sha256": "a4cac376131b41aa10b60a075b11c80264bfa860a5509d22cde259c5e85867f8",
+      "actual_sha256": "a4cac376131b41aa10b60a075b11c80264bfa860a5509d22cde259c5e85867f8",
+      "bytes": 559182,
+      "status": "match"
+    },
+    "GDSC2_fitted_dose_response_27Oct23.xlsx": {
+      "expected_sha256": "0e99120a14a003dcbd3c27c020f1cfd35e38ee091067a2406f66c0d4dbc1c899",
+      "actual_sha256": "0e99120a14a003dcbd3c27c020f1cfd35e38ee091067a2406f66c0d4dbc1c899",
+      "bytes": 22112537,
+      "status": "match"
+    },
+    "OmicsExpressionProteinCodingGenesTPMLogp1.csv": {
+      "expected_sha256": "39eff342bbbbe0a40208545e93a69cc85a945899592f9d683f87e3b2bb121670",
+      "actual_sha256": "f5e2d22c34677f66e655b3b7a5bb15157dbaa0f26ee808832c39b65037947967",
+      "bytes": 167362560,
+      "status": "quarantine"
+    },
+    "secondary-screen-dose-response-curve-parameters.csv": {
+      "expected_sha256": "88d1013506e0cd6f191a51c5f3fdd3fb2be54f8afb4e19a5d1f8538e81fbfec8",
+      "actual_sha256": "93ee48b4ae0f1fe54031b7b2309affd4b74706575a32edf2c0711b8b1711680c",
+      "bytes": 243269632,
+      "status": "quarantine"
+    },
+    "screened_compounds_rel_8.5_inchi.csv": {
+      "expected_sha256": "16fb779bf55a0171ef388d1764d074db28c12e3e28ddc74516816dfd2568061d",
+      "actual_sha256": "16fb779bf55a0171ef388d1764d074db28c12e3e28ddc74516816dfd2568061d",
+      "bytes": 60969,
+      "status": "match"
+    },
+    "CRISPRGeneEffect.csv": {
+      "expected_sha256": "d155149181308f8e16b6a4677cde3e5af1ddef68ada1947486ae8c0bcb231452",
+      "actual_sha256": "d155149181308f8e16b6a4677cde3e5af1ddef68ada1947486ae8c0bcb231452",
+      "bytes": 419330454,
+      "status": "match"
+    }
+  },
+  "annotation": {
+    "compound_ids": 621,
+    "valid_full_inchikeys": 501,
+    "missing_inchikeys": 120,
+    "invalid_nonmissing_inchikeys": 0,
+    "distinct_valid_keys": 417
+  },
+  "crispr": {
+    "models": 1150,
+    "genes": 18443,
+    "total_entries": 21209450,
+    "finite_entries": 20443404,
+    "missing_entries": 766046,
+    "matched_metadata_models": 1150,
+    "breast_models": 51,
+    "breast_patient_ids": 48,
+    "breast_finite_entries": 908979,
+    "breast_total_entries": 940593,
+    "status": "coverage_only_not_dependency_inference"
+  },
+  "limitations": "Local hashes only for new files. Quarantined inputs excluded. No external response prediction scores or gene-level dependency conclusions."
+}
