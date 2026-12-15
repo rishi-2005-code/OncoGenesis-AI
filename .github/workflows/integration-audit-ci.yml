@@ -11,4 +11,4 @@ jobs:
         with:
           python-version: '3.13'
       - run: pip install -r requirements.txt
-      - run: python -m pytest -q research/v0.9/test_integration_audit.py
+      - run: python -m pytest -q research/v0.9/test_integration_audit.py research/v0.9/test_structure_audit.py
