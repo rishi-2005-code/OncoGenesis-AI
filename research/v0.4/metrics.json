@@ -1,0 +1,56 @@
+{
+  "data_files_matching_prior_audit": 10,
+  "publisher_checksum_verified": false,
+  "gdsc_rows": 242036,
+  "breast_rows": 13388,
+  "profiles": 47,
+  "genes": 19193,
+  "patient_groups": 47,
+  "usable_pairs": 12108,
+  "evaluated_pairs": 12068,
+  "drugs": 285,
+  "models": {
+    "median": {
+      "mae": 1.056702019265827,
+      "delta_vs_median": 0.0,
+      "conditional_cluster_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "ridge_fold_scaled": {
+      "mae": 1.0689824592406003,
+      "delta_vs_median": -0.01228043997477335,
+      "conditional_cluster_ci95": [
+        -0.06617974079811012,
+        0.04308425698192109
+      ]
+    },
+    "pca5_ridge": {
+      "mae": 1.0342039923653534,
+      "delta_vs_median": 0.022498026900473533,
+      "conditional_cluster_ci95": [
+        -0.006648137615769863,
+        0.05031421892685524
+      ]
+    },
+    "knn5": {
+      "mae": 1.0893504653629433,
+      "delta_vs_median": -0.03264844609711637,
+      "conditional_cluster_ci95": [
+        -0.08741265580946778,
+        0.02449010513232283
+      ]
+    }
+  },
+  "pathway_labels": 24,
+  "validation_checks": "7 grouped benchmark assertions and exact repeated-prediction equality; 10 prior-audit checksum comparisons",
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0"
+  },
+  "limitations": "Exploratory internal comparison of already examined data, no external validation. Conditional bootstrap does not include retraining uncertainty or multiplicity. Publisher checksum verification, LINCS parsing, longitudinal data, selectivity and GitHub integration pending."
+}

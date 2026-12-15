@@ -1,0 +1,7 @@
+# OncoGenesis AI v0.4 — exploratory real-data benchmark
+Run `python run_research.py --data /path/to/original/files --out results`.
+The script requires all ten original files and checks them against the prior audit SHA-256 manifest. This is integrity continuity, not publisher authentication. No synthetic inputs or fallback.
+The benchmark uses exact Sanger IDs, excludes ambiguous metadata matches and missing expression profiles, aggregates replicate response measurements by median, and groups held-out observations by patient ID. Scaling and randomized PCA are fit only on outer training cell lines. Fixed per-drug models: training median, dual ridge (alpha 10), five-component PCA with ridge (alpha 10), and five-nearest-neighbor mean. No model selection is claimed. 2,000 patient-cluster bootstrap replicates condition on fitted OOF predictions.
+Pathway coverage uses original GDSC pathway labels; it is not pathway enrichment or evidence of causality. The local analysis did not parse legacy LINCS XLS files (xlrd unavailable). The published protocol identifies 72-hour endpoints, insufficient for longitudinal kinetics. Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC5655815/
+Longitudinal source identified but not acquired: https://doi.org/10.1371/journal.pcbi.1009104 and https://github.com/brocklab/Drug-Response-Dynamics-Model-Calibration.
+No healthy-cell selectivity, clinical or cure-time inference. No raw datasets included. No GitHub branch update attempted after prior blocked operation. Main remains v0.2.

@@ -1,0 +1,25 @@
+PATHWAY_NAME,rows,drug_ids
+Unclassified,1481,35
+PI3K/MTOR signaling,1317,27
+Other,1193,29
+DNA replication,981,21
+"Other, kinases",927,22
+ERK MAPK signaling,727,15
+Genome integrity,646,13
+Cell cycle,622,13
+Chromatin histone methylation,599,13
+Apoptosis regulation,588,13
+RTK signaling,557,12
+Chromatin other,462,10
+Chromatin histone acetylation,454,10
+WNT signaling,393,9
+Mitosis,387,8
+Protein stability and degradation,365,9
+EGFR signaling,356,7
+IGF1R signaling,297,6
+Metabolism,258,6
+Cytoskeleton,228,5
+Hormone-related,201,5
+p53 pathway,200,4
+JNK and p38 signaling,98,2
+ABL signaling,51,1

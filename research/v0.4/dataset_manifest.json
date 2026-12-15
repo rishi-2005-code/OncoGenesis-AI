@@ -1,0 +1,75 @@
+{
+  "total_bytes": 500471146,
+  "files": [
+    {
+      "filename": "GDSC2_fitted_dose_response_27Oct23.xlsx",
+      "bytes": 22112537,
+      "sha256": "0e99120a14a003dcbd3c27c020f1cfd35e38ee091067a2406f66c0d4dbc1c899",
+      "source_url": "https://cellmodelpassports.sanger.ac.uk/downloads/gdsc",
+      "verification": "Locally calculated SHA-256; publisher checksum not independently retrieved"
+    },
+    {
+      "filename": "Model.csv",
+      "bytes": 559182,
+      "sha256": "a4cac376131b41aa10b60a075b11c80264bfa860a5509d22cde259c5e85867f8",
+      "source_url": "https://doi.org/10.25452/figshare.plus.25880521.v1",
+      "verification": "Locally calculated SHA-256; publisher checksum not independently retrieved"
+    },
+    {
+      "filename": "OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+      "bytes": 460868099,
+      "sha256": "39eff342bbbbe0a40208545e93a69cc85a945899592f9d683f87e3b2bb121670",
+      "source_url": "https://doi.org/10.25452/figshare.plus.25880521.v1",
+      "verification": "Locally calculated SHA-256; publisher checksum not independently retrieved"
+    },
+    {
+      "filename": "Screen20245_LJP-8.xls",
+      "bytes": 4377088,
+      "sha256": "4d3190109a9873c3254c28380f87b616fa78e6aa13675d45c2881ba7cda3e254",
+      "source_url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/",
+      "verification": "Locally calculated SHA-256; publisher checksum not independently retrieved"
+    },
+    {
+      "filename": "Screen20246_LJP-9.xls",
+      "bytes": 4245504,
+      "sha256": "9c973ef662cf4f72174197a02ca28ef6cbf67fe6ea31fa29504579d326445152",
+      "source_url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/",
+      "verification": "Locally calculated SHA-256; publisher checksum not independently retrieved"
+    },
+    {
+      "filename": "Screen20247_LJP-10.xls",
+      "bytes": 3746304,
+      "sha256": "ae8cbe3e814195ea9e615e4ac8e8a7d224d500d136fde9e80caccaf5d778f20f",
+      "source_url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/",
+      "verification": "Locally calculated SHA-256; publisher checksum not independently retrieved"
+    },
+    {
+      "filename": "Screen20248_LJP-11.xls",
+      "bytes": 1137152,
+      "sha256": "5ffeda699852a90552f150d707c0f6ba6aa375fcc57d76167f9cf1d3a53e3907",
+      "source_url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/",
+      "verification": "Locally calculated SHA-256; publisher checksum not independently retrieved"
+    },
+    {
+      "filename": "Screen20249_LJP-12.xls",
+      "bytes": 1126400,
+      "sha256": "70650d60e4598b8a841155c1523526df048467ebe6eb105f751b2bf69ab17954",
+      "source_url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/",
+      "verification": "Locally calculated SHA-256; publisher checksum not independently retrieved"
+    },
+    {
+      "filename": "Screen20250_LJP-13.xls",
+      "bytes": 1131008,
+      "sha256": "a32f911155e7afb045b1140e097952bd37fcc3214eb81d7dcd93126012a0ef1b",
+      "source_url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/",
+      "verification": "Locally calculated SHA-256; publisher checksum not independently retrieved"
+    },
+    {
+      "filename": "Screen20251_LJP-14.xls",
+      "bytes": 1167872,
+      "sha256": "ebb2f07a60cb2c3052f18f5809e88c9f90e2289c4c71bb3833db807566265a26",
+      "source_url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/",
+      "verification": "Locally calculated SHA-256; publisher checksum not independently retrieved"
+    }
+  ]
+}
