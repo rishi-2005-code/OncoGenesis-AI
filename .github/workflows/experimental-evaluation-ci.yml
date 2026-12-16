@@ -1,0 +1,16 @@
+name: v0.14 experimental evaluation CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  evaluation-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q research/v0.14/test_evaluation.py
+      - run: python research/v0.14/studio.py --current research/v0.14/results.json --previous research/v0.13/results.json --out /tmp/studio.html
+      - run: grep -q '636 trajectories in 12' /tmp/studio.html && grep -q '18,947,824' /tmp/studio.html && grep -q '1800/2000' /tmp/studio.html
