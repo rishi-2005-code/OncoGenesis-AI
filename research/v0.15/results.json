@@ -1,0 +1,129 @@
+{
+  "status": "exploratory_retrospective_analysis",
+  "fingerprints": {
+    "archive": "446f953856e17e21998fb49d55a413ed7f22b142956b4488115a4f50946e4fff",
+    "inventory": "1f6dc1530fa3130a522c5662bec2030bb7653084d08e89452a04194da1b84052",
+    "metadata": "a4cac376131b41aa10b60a075b11c80264bfa860a5509d22cde259c5e85867f8",
+    "expression": "39eff342bbbbe0a40208545e93a69cc85a945899592f9d683f87e3b2bb121670",
+    "crispr": "d155149181308f8e16b6a4677cde3e5af1ddef68ada1947486ae8c0bcb231452"
+  },
+  "longitudinal": {
+    "excluded_conflict": 12,
+    "excluded_controls": 18,
+    "ineligible": 7,
+    "fit_failures": 3,
+    "evaluated": 608,
+    "groups": 12,
+    "folds": [
+      {
+        "group": "GH1818",
+        "traces": 54,
+        "curve_mae": 0.40056815506224847,
+        "persistence_mae": 0.260716107200773,
+        "calibration_mae": 0.05548523352659744
+      },
+      {
+        "group": "GH1825",
+        "traces": 47,
+        "curve_mae": 196.66409697520123,
+        "persistence_mae": 33.61232623954091,
+        "calibration_mae": 93.91278194285434
+      },
+      {
+        "group": "GH1907",
+        "traces": 22,
+        "curve_mae": 0.6530376349146647,
+        "persistence_mae": 0.0653604696618792,
+        "calibration_mae": 0.00666899405213016
+      },
+      {
+        "group": "GH1908",
+        "traces": 48,
+        "curve_mae": 0.1146810451521618,
+        "persistence_mae": 0.026788731261590704,
+        "calibration_mae": 0.010992067347060883
+      },
+      {
+        "group": "GH1909",
+        "traces": 54,
+        "curve_mae": 0.24671809875290301,
+        "persistence_mae": 0.2175212275632202,
+        "calibration_mae": 0.015358682328323605
+      },
+      {
+        "group": "GH1910",
+        "traces": 48,
+        "curve_mae": 0.09498599133251223,
+        "persistence_mae": 0.0498043320181926,
+        "calibration_mae": 0.015188027203472192
+      },
+      {
+        "group": "GH1911",
+        "traces": 60,
+        "curve_mae": 0.03892625245288885,
+        "persistence_mae": 0.06874741831050855,
+        "calibration_mae": 0.010672734769398536
+      },
+      {
+        "group": "GH1915",
+        "traces": 60,
+        "curve_mae": 0.2592705654032744,
+        "persistence_mae": 0.09977274300629753,
+        "calibration_mae": 0.018849376432156856
+      },
+      {
+        "group": "GH1919",
+        "traces": 60,
+        "curve_mae": 0.07890342807521535,
+        "persistence_mae": 0.03542175106465172,
+        "calibration_mae": 0.01254069850474198
+      },
+      {
+        "group": "GH1920",
+        "traces": 48,
+        "curve_mae": 0.03950635965207725,
+        "persistence_mae": 0.119035905717019,
+        "calibration_mae": 0.011610162686763771
+      },
+      {
+        "group": "GH1950",
+        "traces": 47,
+        "curve_mae": 0.6889617168633074,
+        "persistence_mae": 0.0558439532403869,
+        "calibration_mae": 0.013888905875645487
+      },
+      {
+        "group": "GH2003",
+        "traces": 60,
+        "curve_mae": 1.0020640039753486,
+        "persistence_mae": 0.1057516829743666,
+        "calibration_mae": 0.10142446761029467
+      }
+    ],
+    "group_macro_mae": {
+      "curve_mae": 16.690143352236486,
+      "persistence_mae": 2.8930908801299835,
+      "calibration_mae": 7.848788441099244
+    },
+    "groups_improved": 2,
+    "deletion_summary_range": [
+      -15.058559928303906,
+      -0.22844172087433784
+    ]
+  },
+  "genomics": {
+    "shared_breast_models": 47,
+    "unique_patient_identifiers": 45,
+    "discovery_groups": 30,
+    "validation_groups": 15,
+    "shared_gene_ids": 18404,
+    "discovery_testable": 17505,
+    "discovery_bh_selected": 10,
+    "validation_testable_selected": 10,
+    "validation_same_sign": 8,
+    "validation_holm_same_sign": 3,
+    "discovery_median_rho": -0.026699299308611587,
+    "validation_median_rho": -0.010714285714285714
+  },
+  "limitations": "Reduced curve fitted to early observed post-treatment measurements, not original model reproduction or intervention prediction. Patient-identifier split within one cell-model dataset; approximate rank tests, exploratory associations, not causal dependencies or independent patient validation."
+}
