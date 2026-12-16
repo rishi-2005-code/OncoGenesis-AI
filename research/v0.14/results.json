@@ -1,0 +1,170 @@
+{
+  "status": "retrospective_measurement_benchmark_and_data_coverage",
+  "longitudinal": {
+    "quarantined": 12,
+    "ineligible": 0,
+    "evaluated": 636,
+    "source_groups": 12,
+    "folds": [
+      {
+        "group": "GH1818",
+        "trajectories": 60,
+        "mae": {
+          "persistence": 0.3529802648446724,
+          "local_linear": 0.15745330257975867,
+          "training_median_drift": 0.20278113782336135
+        }
+      },
+      {
+        "group": "GH1825",
+        "trajectories": 60,
+        "mae": {
+          "persistence": 0.15096951493692357,
+          "local_linear": 0.016009745045319778,
+          "training_median_drift": 0.038446890402422995
+        }
+      },
+      {
+        "group": "GH1907",
+        "trajectories": 24,
+        "mae": {
+          "persistence": 0.24295445817256311,
+          "local_linear": 0.22662322137595878,
+          "training_median_drift": 0.06723515626333357
+        }
+      },
+      {
+        "group": "GH1908",
+        "trajectories": 48,
+        "mae": {
+          "persistence": 0.32440093714838564,
+          "local_linear": 0.1695529724408064,
+          "training_median_drift": 0.13723165116690192
+        }
+      },
+      {
+        "group": "GH1909",
+        "trajectories": 60,
+        "mae": {
+          "persistence": 0.3175212751155344,
+          "local_linear": 0.16139394318449318,
+          "training_median_drift": 0.12989243322033667
+        }
+      },
+      {
+        "group": "GH1910",
+        "trajectories": 48,
+        "mae": {
+          "persistence": 0.47558373590162145,
+          "local_linear": 0.2910629219026774,
+          "training_median_drift": 0.29202556373254995
+        }
+      },
+      {
+        "group": "GH1911",
+        "trajectories": 60,
+        "mae": {
+          "persistence": 0.4747051055739116,
+          "local_linear": 0.2872045422407115,
+          "training_median_drift": 0.2924900499253311
+        }
+      },
+      {
+        "group": "GH1915",
+        "trajectories": 60,
+        "mae": {
+          "persistence": 0.4660852522995299,
+          "local_linear": 0.20402972070083436,
+          "training_median_drift": 0.2792399850682805
+        }
+      },
+      {
+        "group": "GH1919",
+        "trajectories": 60,
+        "mae": {
+          "persistence": 0.2152511096971055,
+          "local_linear": 0.017533708088300813,
+          "training_median_drift": 0.028740280254713473
+        }
+      },
+      {
+        "group": "GH1920",
+        "trajectories": 48,
+        "mae": {
+          "persistence": 0.2219319897816466,
+          "local_linear": 0.028882460249304076,
+          "training_median_drift": 0.03248674686262956
+        }
+      },
+      {
+        "group": "GH1950",
+        "trajectories": 48,
+        "mae": {
+          "persistence": 0.15348498034384098,
+          "local_linear": 0.1356613516894245,
+          "training_median_drift": 0.04241343947873911
+        }
+      },
+      {
+        "group": "GH2003",
+        "trajectories": 60,
+        "mae": {
+          "persistence": 0.09792637672602617,
+          "local_linear": 0.10660664930636715,
+          "training_median_drift": 0.0972541951543595
+        }
+      }
+    ],
+    "macro_mae": {
+      "persistence": 0.2911495833784801,
+      "local_linear": 0.15016787823366307,
+      "training_median_drift": 0.13668646077941332
+    },
+    "local_linear_improved_groups": 11,
+    "deletion_summary_range": [
+      0.12997499364900988,
+      0.15458733948346778
+    ]
+  },
+  "genomics": {
+    "expression_shape": [
+      1517,
+      19159
+    ],
+    "crispr_shape": [
+      1150,
+      18443
+    ],
+    "expression_ambiguous_gene_ids": 17,
+    "expression_excluded_columns": 34,
+    "crispr_ambiguous_gene_ids": 0,
+    "crispr_excluded_columns": 0,
+    "shared": {
+      "models": 1066,
+      "gene_ids": 18404,
+      "paired_entries": 19618664,
+      "both_finite": 18947824,
+      "expression_missing": 0,
+      "crispr_missing": 670840,
+      "models_complete": 6
+    },
+    "breast": {
+      "models": 47,
+      "gene_ids": 18404,
+      "paired_entries": 864988,
+      "both_finite": 837377,
+      "expression_missing": 0,
+      "crispr_missing": 27611,
+      "models_complete": 1
+    },
+    "status": "joint_measurement_coverage_only"
+  },
+  "fingerprints": {
+    "archive": "446f953856e17e21998fb49d55a413ed7f22b142956b4488115a4f50946e4fff",
+    "inventory": "1f6dc1530fa3130a522c5662bec2030bb7653084d08e89452a04194da1b84052",
+    "expression": "39eff342bbbbe0a40208545e93a69cc85a945899592f9d683f87e3b2bb121670",
+    "crispr": "d155149181308f8e16b6a4677cde3e5af1ddef68ada1947486ae8c0bcb231452",
+    "metadata": "a4cac376131b41aa10b60a075b11c80264bfa860a5509d22cde259c5e85867f8"
+  },
+  "limitations": "Generic short-window forecasting on processed observations; no treatment inputs, intervention prediction or mechanistic calibration. Source-group summaries are descriptive. Gene alignment and missingness only; no dependency inference."
+}
