@@ -1,0 +1,19 @@
+name: v0.16 quality audit CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  quality-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q research/v0.16/test_quality_audit.py
+      - run: node research/v0.16/render.mjs /tmp/studio.html
+      - run: cmp /tmp/studio.html research/v0.16/index.html
