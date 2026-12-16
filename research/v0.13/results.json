@@ -1,0 +1,72 @@
+{
+  "status": "conditional_fixed_prediction_sensitivity",
+  "matched_pairs": 859,
+  "scored_pairs": 858,
+  "patient_groups": 20,
+  "scored_compounds": 49,
+  "original_median_correlation": {
+    "pca5_ridge": 0.10049019607843138,
+    "median": -0.028627309611311037,
+    "LN_IC50": 0.19548872180451127
+  },
+  "original_median_paired_delta": 0.17549511942324136,
+  "deletion_checks": 20,
+  "valid_deletion_checks": 20,
+  "deletion_range": {
+    "median_correlation": {
+      "pca5_ridge": [
+        0.03636363636363636,
+        0.15
+      ],
+      "median": [
+        -0.07748751900686214,
+        0.014035529946389324
+      ],
+      "LN_IC50": [
+        0.15472531664133835,
+        0.23684210526315788
+      ]
+    },
+    "median_paired_delta": [
+      0.12485951896747677,
+      0.20506121667637686
+    ]
+  },
+  "bootstrap_draws": 2000,
+  "valid_draws": 1800,
+  "undefined_draws": 200,
+  "seed": 42,
+  "conditional_central_95pct_quantiles": {
+    "median_correlation": {
+      "pca5_ridge": [
+        0.012381760821324493,
+        0.24359727540791856
+      ],
+      "median": [
+        -0.1582418720542587,
+        0.08562055644890376
+      ],
+      "LN_IC50": [
+        0.11750839683017014,
+        0.34105353030520835
+      ]
+    },
+    "median_paired_delta": [
+      0.0069002555959927405,
+      0.30778483596469525
+    ]
+  },
+  "limitations": "Fixed predictions and fixed eligible compounds. Resample patient identifiers jointly across compounds. Resamples require at least three distinct observations and nonconstant ranks for every compound/endpoint. Incomplete draws excluded; quantiles conditional on acceptance, not confirmatory confidence intervals. Training overlap, model selection, compound sampling, assay differences and retraining uncertainty not addressed.",
+  "input_fingerprints": {
+    "GDSC2_fitted_dose_response_27Oct23.xlsx": "0e99120a14a003dcbd3c27c020f1cfd35e38ee091067a2406f66c0d4dbc1c899",
+    "Model.csv": "a4cac376131b41aa10b60a075b11c80264bfa860a5509d22cde259c5e85867f8",
+    "OmicsExpressionProteinCodingGenesTPMLogp1.csv": "39eff342bbbbe0a40208545e93a69cc85a945899592f9d683f87e3b2bb121670",
+    "secondary-screen-dose-response-curve-parameters.csv": "88d1013506e0cd6f191a51c5f3fdd3fb2be54f8afb4e19a5d1f8538e81fbfec8",
+    "secondary-screen-cell-line-info.csv": "b93436b5f4bcf5fd14589697be4ca8f99ffd99d639223080380bc514c3718d27",
+    "secondary-screen-readme.txt": "ed453e2bbaecff26cf923d8a69290f2c18fd7488d5a7d6903821980e6d49c99d",
+    "screened_compounds_rel_8.5_inchi.csv": "16fb779bf55a0171ef388d1764d074db28c12e3e28ddc74516816dfd2568061d"
+  },
+  "historical_source_blob": "357fc38299011f296da6801ebb1f8ad30591db28",
+  "internal_predictions": 12068,
+  "internal_pca_mae": 1.0342039923653534
+}
