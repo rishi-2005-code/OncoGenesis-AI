@@ -1,0 +1,174 @@
+{
+  "status": "historical_prediction_scale_sensitivity_only",
+  "input_hashes": {
+    "archive": "446f953856e17e21998fb49d55a413ed7f22b142956b4488115a4f50946e4fff",
+    "inventory": "1f6dc1530fa3130a522c5662bec2030bb7653084d08e89452a04194da1b84052"
+  },
+  "excluded_conflict": 12,
+  "excluded_controls": 18,
+  "ineligible": 7,
+  "fit_failures": 3,
+  "evaluated": 608,
+  "groups": 12,
+  "folds": [
+    {
+      "group": "GH1818",
+      "traces": 54,
+      "anchor_mae": {
+        "curve": 0.40056815506224847,
+        "persistence": 0.260716107200773
+      },
+      "early_median_mae": {
+        "curve": 0.2940240901789126,
+        "persistence": 0.16710134010312241
+      }
+    },
+    {
+      "group": "GH1825",
+      "traces": 47,
+      "anchor_mae": {
+        "curve": 196.66409697520123,
+        "persistence": 33.61232623954091
+      },
+      "early_median_mae": {
+        "curve": 3.496442740840069,
+        "persistence": 0.226626208338245
+      }
+    },
+    {
+      "group": "GH1907",
+      "traces": 22,
+      "anchor_mae": {
+        "curve": 0.6530376349146647,
+        "persistence": 0.0653604696618792
+      },
+      "early_median_mae": {
+        "curve": 0.6643725560220168,
+        "persistence": 0.07000340662948078
+      }
+    },
+    {
+      "group": "GH1908",
+      "traces": 48,
+      "anchor_mae": {
+        "curve": 0.1146810451521618,
+        "persistence": 0.026788731261590704
+      },
+      "early_median_mae": {
+        "curve": 0.1312270804154713,
+        "persistence": 0.029417028538514575
+      }
+    },
+    {
+      "group": "GH1909",
+      "traces": 54,
+      "anchor_mae": {
+        "curve": 0.24671809875290301,
+        "persistence": 0.2175212275632202
+      },
+      "early_median_mae": {
+        "curve": 0.21517011410949557,
+        "persistence": 0.18260349588188077
+      }
+    },
+    {
+      "group": "GH1910",
+      "traces": 48,
+      "anchor_mae": {
+        "curve": 0.09498599133251223,
+        "persistence": 0.0498043320181926
+      },
+      "early_median_mae": {
+        "curve": 0.08624745022664765,
+        "persistence": 0.046239522770275376
+      }
+    },
+    {
+      "group": "GH1911",
+      "traces": 60,
+      "anchor_mae": {
+        "curve": 0.03892625245288885,
+        "persistence": 0.06874741831050855
+      },
+      "early_median_mae": {
+        "curve": 0.0410065694822911,
+        "persistence": 0.07334966406026194
+      }
+    },
+    {
+      "group": "GH1915",
+      "traces": 60,
+      "anchor_mae": {
+        "curve": 0.2592705654032744,
+        "persistence": 0.09977274300629753
+      },
+      "early_median_mae": {
+        "curve": 0.268975713885621,
+        "persistence": 0.10907983728869057
+      }
+    },
+    {
+      "group": "GH1919",
+      "traces": 60,
+      "anchor_mae": {
+        "curve": 0.07890342807521535,
+        "persistence": 0.03542175106465172
+      },
+      "early_median_mae": {
+        "curve": 0.07447125273947595,
+        "persistence": 0.03417769847849024
+      }
+    },
+    {
+      "group": "GH1920",
+      "traces": 48,
+      "anchor_mae": {
+        "curve": 0.03950635965207725,
+        "persistence": 0.119035905717019
+      },
+      "early_median_mae": {
+        "curve": 0.036993682816834815,
+        "persistence": 0.11039136891743367
+      }
+    },
+    {
+      "group": "GH1950",
+      "traces": 47,
+      "anchor_mae": {
+        "curve": 0.6889617168633074,
+        "persistence": 0.0558439532403869
+      },
+      "early_median_mae": {
+        "curve": 0.6745385391119479,
+        "persistence": 0.05591075828830561
+      }
+    },
+    {
+      "group": "GH2003",
+      "traces": 60,
+      "anchor_mae": {
+        "curve": 1.0020640039753486,
+        "persistence": 0.1057516829743666
+      },
+      "early_median_mae": {
+        "curve": 0.2747384372741234,
+        "persistence": 0.1152513188159638
+      }
+    }
+  ],
+  "macro_mae": {
+    "anchor_mae": {
+      "curve": 16.690143352236486,
+      "persistence": 2.8930908801299835
+    },
+    "early_median_mae": {
+      "curve": 0.5215173522585755,
+      "persistence": 0.10167930400922208
+    }
+  },
+  "groups_improved": {
+    "anchor_mae": 2,
+    "early_median_mae": 2
+  },
+  "limitations": "Same historical fits and cohort. Alternate denominator uses early observed median; retrospective metric sensitivity, not a new model or evidence of treatment prediction. Future coverage determines eligibility. No raw counts changed."
+}
