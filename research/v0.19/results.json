@@ -1,0 +1,349 @@
+{
+  "status": "exploratory_full_fold_qc_and_64px_unet",
+  "archive_sha256": [
+    "a450ebdd0fb24a885aab2dd2dd55ba14dc563a651552279f855c389ee4a394f1",
+    "2a2fae6c21f36fe56170e50c9682f777b5e8625cd2e97bb07af0dcb9c2c1c200",
+    "f9b98cff155707fba88a7be4999d55509b87486b0e58957ce7bad7ce48f97de7"
+  ],
+  "runtime": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "qc": [
+    {
+      "fold": 1,
+      "patches": 2656,
+      "tissues": {
+        "Adrenal_gland": 134,
+        "Bile-duct": 159,
+        "Bladder": 21,
+        "Breast": 827,
+        "Cervix": 155,
+        "Colon": 478,
+        "Esophagus": 155,
+        "HeadNeck": 70,
+        "Kidney": 37,
+        "Liver": 65,
+        "Lung": 80,
+        "Ovarian": 54,
+        "Pancreatic": 78,
+        "Prostate": 77,
+        "Skin": 59,
+        "Stomach": 50,
+        "Testis": 60,
+        "Thyroid": 80,
+        "Uterus": 17
+      },
+      "overlap_pixels": 1216,
+      "overlap_patches": 194,
+      "background_mismatch_patches": 36,
+      "class_pixel_counts_excluding_overlap": [
+        144404042,
+        15717975,
+        3114144,
+        6441014,
+        113771,
+        4271454
+      ],
+      "channel_instance_id_counts": [
+        26201,
+        10820,
+        16388,
+        967,
+        8842
+      ],
+      "exact_duplicate_images_within_fold": 0,
+      "archive_members": [
+        "Fold 1/",
+        "Fold 1/images/",
+        "Fold 1/README.md",
+        "Fold 1/masks/",
+        "Fold 1/images/fold1/",
+        "Fold 1/masks/README.md",
+        "Fold 1/masks/fold1/",
+        "Fold 1/masks/by-nc-sa.md",
+        "Fold 1/images/fold1/types.npy",
+        "Fold 1/images/fold1/images.npy",
+        "Fold 1/masks/fold1/masks.npy"
+      ]
+    },
+    {
+      "fold": 2,
+      "patches": 2523,
+      "tissues": {
+        "Adrenal_gland": 148,
+        "Bile-duct": 103,
+        "Bladder": 61,
+        "Breast": 749,
+        "Cervix": 52,
+        "Colon": 468,
+        "Esophagus": 128,
+        "HeadNeck": 169,
+        "Kidney": 56,
+        "Liver": 66,
+        "Lung": 53,
+        "Ovarian": 40,
+        "Pancreatic": 89,
+        "Prostate": 37,
+        "Skin": 87,
+        "Stomach": 48,
+        "Testis": 79,
+        "Thyroid": 84,
+        "Uterus": 6
+      },
+      "overlap_pixels": 1572,
+      "overlap_patches": 190,
+      "background_mismatch_patches": 59,
+      "class_pixel_counts_excluding_overlap": [
+        138661231,
+        13017460,
+        3011460,
+        6335525,
+        103961,
+        4216119
+      ],
+      "channel_instance_id_counts": [
+        22731,
+        10631,
+        16756,
+        884,
+        8870
+      ],
+      "exact_duplicate_images_within_fold": 0,
+      "archive_members": [
+        "Fold 2/",
+        "Fold 2/images/",
+        "Fold 2/README.md",
+        "Fold 2/masks/",
+        "Fold 2/images/fold2/",
+        "Fold 2/masks/fold2/",
+        "Fold 2/masks/README.md",
+        "Fold 2/masks/by-nc-sa.md",
+        "Fold 2/images/fold2/types.npy",
+        "Fold 2/images/fold2/images.npy",
+        "Fold 2/masks/fold2/masks.npy"
+      ]
+    },
+    {
+      "fold": 3,
+      "patches": 2722,
+      "tissues": {
+        "Adrenal_gland": 155,
+        "Bile-duct": 158,
+        "Bladder": 64,
+        "Breast": 775,
+        "Cervix": 86,
+        "Colon": 494,
+        "Esophagus": 141,
+        "HeadNeck": 145,
+        "Kidney": 41,
+        "Liver": 93,
+        "Lung": 51,
+        "Ovarian": 52,
+        "Pancreatic": 28,
+        "Prostate": 68,
+        "Skin": 41,
+        "Stomach": 48,
+        "Testis": 57,
+        "Thyroid": 62,
+        "Uterus": 163
+      },
+      "overlap_pixels": 1530,
+      "overlap_patches": 191,
+      "background_mismatch_patches": 67,
+      "class_pixel_counts_excluding_overlap": [
+        148168339,
+        16113411,
+        3060370,
+        6570537,
+        140225,
+        4334580
+      ],
+      "channel_instance_id_counts": [
+        28471,
+        10825,
+        17441,
+        1057,
+        8860
+      ],
+      "exact_duplicate_images_within_fold": 0,
+      "archive_members": [
+        "Fold 3/",
+        "Fold 3/images/",
+        "Fold 3/README.md",
+        "Fold 3/masks/",
+        "Fold 3/images/fold3/",
+        "Fold 3/masks/fold3/",
+        "Fold 3/masks/README.md",
+        "Fold 3/masks/by-nc-sa.md",
+        "Fold 3/images/fold3/types.npy",
+        "Fold 3/images/fold3/images.npy",
+        "Fold 3/masks/fold3/masks.npy"
+      ]
+    }
+  ],
+  "training": {
+    "status": "exploratory_64px_semantic_unet",
+    "epochs": 2,
+    "seed": 42,
+    "training_loss": [
+      1.3751863270271114,
+      1.0904665640214595
+    ],
+    "weights": [
+      1,
+      3.0046458898977395,
+      6.747756167932407,
+      4.691063772080043,
+      15,
+      5.764856305627836
+    ],
+    "duplicate_hash_groups": 0,
+    "cross_fold_duplicate_hash_groups": 0,
+    "limitations": "64x64 downsampled pixels; original folds kept, no slide IDs; exclude all exact duplicate hashes and background-invalid patches; overlap pixels ignored. One fixed training run, no external validation, no instance or clinical conclusions."
+  },
+  "fold_metrics": [
+    {
+      "fold": 1,
+      "eligible": 2620,
+      "excluded": 36,
+      "metrics": {
+        "foreground_dice": 0.6293247362331695,
+        "class_dice": {
+          "background": 0.928231442558571,
+          "neoplastic": 0.40660787978375124,
+          "inflammatory": 0,
+          "connective": 0.07691473769112686,
+          "dead": 0,
+          "epithelial": 0
+        },
+        "truth_pixels": {
+          "background": 8875822,
+          "neoplastic": 983155,
+          "inflammatory": 194935,
+          "connective": 403335,
+          "dead": 7127,
+          "epithelial": 267074
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "eligible": 2464,
+      "excluded": 59,
+      "metrics": {
+        "foreground_dice": 0.6283292241051583,
+        "class_dice": {
+          "background": 0.9307629671444058,
+          "neoplastic": 0.384455326036873,
+          "inflammatory": 0,
+          "connective": 0.07945218225440914,
+          "dead": 0,
+          "epithelial": 0
+        },
+        "truth_pixels": {
+          "background": 8424089,
+          "neoplastic": 813213,
+          "inflammatory": 188609,
+          "connective": 396118,
+          "dead": 6543,
+          "epithelial": 263883
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "eligible": 2655,
+      "excluded": 67,
+      "metrics": {
+        "foreground_dice": 0.6292530352673417,
+        "class_dice": {
+          "background": 0.9269931018785422,
+          "neoplastic": 0.4130949955580532,
+          "inflammatory": 0,
+          "connective": 0.07189148487494289,
+          "dead": 0,
+          "epithelial": 0
+        },
+        "truth_pixels": {
+          "background": 8984906,
+          "neoplastic": 1007098,
+          "inflammatory": 191529,
+          "connective": 411405,
+          "dead": 8751,
+          "epithelial": 271107
+        }
+      }
+    }
+  ],
+  "test_tissue_foreground_dice": {
+    "Adrenal_gland": 0.5319563999716715,
+    "Bile-duct": 0.6595067581947132,
+    "Bladder": 0.667997542997543,
+    "Breast": 0.6574811453956884,
+    "Cervix": 0.6608465974093781,
+    "Colon": 0.6194637118834856,
+    "Esophagus": 0.611563256750036,
+    "HeadNeck": 0.5516000059013588,
+    "Kidney": 0.5522419563971896,
+    "Liver": 0.6557988901834554,
+    "Lung": 0.6045063704261595,
+    "Ovarian": 0.682356858827447,
+    "Pancreatic": 0.6319455694151952,
+    "Prostate": 0.575537588164459,
+    "Skin": 0.6381388671916232,
+    "Stomach": 0.6416215642576674,
+    "Testis": 0.6880350441390547,
+    "Thyroid": 0.6584785657051282,
+    "Uterus": 0.5964668119581181
+  },
+  "test_tissue_counts": {
+    "Adrenal_gland": 634878,
+    "Bile-duct": 622590,
+    "Bladder": 233472,
+    "Breast": 3158006,
+    "Cervix": 323581,
+    "Colon": 1892329,
+    "Esophagus": 577525,
+    "HeadNeck": 548861,
+    "Kidney": 167933,
+    "Liver": 380928,
+    "Lung": 208893,
+    "Ovarian": 212992,
+    "Pancreatic": 114688,
+    "Prostate": 278527,
+    "Skin": 167924,
+    "Stomach": 196604,
+    "Testis": 233469,
+    "Thyroid": 253951,
+    "Uterus": 667645
+  },
+  "instance_subset": {
+    "patches": 128,
+    "prefix_size": 128,
+    "tp": 535,
+    "fp": 1106,
+    "fn": 2262,
+    "sum_matched_iou": 345.07118917132203,
+    "pooled_binary_pq": 0.15550752103259216,
+    "detection_f1": 0.24109959441189724,
+    "limitations": "64px point-sampled ground-truth instances, binary connected components, IoU>0.5, ambiguous pixels ignored, pooled over eligible first 128 breast patches in fold 3. Not official PanNuke metric or full-resolution instance model."
+  },
+  "same_resolution_threshold": {
+    "threshold": 139,
+    "fold_dice": [
+      0.5733724368246165,
+      0.5614128865876628,
+      0.5735909743844049
+    ]
+  },
+  "slide_separation": "Not established; no slide or patient identifiers in archive manifests. Original folds retained; exact image hashes unique.",
+  "published_reference": {
+    "source": "https://arxiv.org/abs/2003.10778",
+    "hover_net_mpq": 0.4629,
+    "hover_net_bpq": 0.6596,
+    "comparison": "Different resolution, subset, metric aggregation and protocol; no like-for-like ranking."
+  }
+}
