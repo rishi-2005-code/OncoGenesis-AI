@@ -1,0 +1,88 @@
+{
+  "status": "measurement_and_identity_qc_only",
+  "longitudinal": {
+    "GH1825": {
+      "eligible_traces": 47,
+      "anchor_below_one": 1,
+      "early_median_over_anchor_above_ten": 9,
+      "minimum_anchor": 0.7409388900710299,
+      "median_anchor": 1919.902031052158,
+      "maximum_median_over_anchor": 4107.569915486023
+    },
+    "other": {
+      "eligible_traces": 564,
+      "anchor_below_one": 0,
+      "early_median_over_anchor_above_ten": 0,
+      "minimum_anchor": 332.29775784753366,
+      "median_anchor": 3141.780444190208,
+      "maximum_median_over_anchor": 8.447098976109217
+    }
+  },
+  "lincs": {
+    "files": [
+      {
+        "file": "Screen20245_LJP-8.xls",
+        "rows": 13356,
+        "comparator_id_rows": 2226,
+        "label_mismatches": 0,
+        "distinct_cell_ids": 6,
+        "unexpected_labels": []
+      },
+      {
+        "file": "Screen20246_LJP-9.xls",
+        "rows": 12982,
+        "comparator_id_rows": 2226,
+        "label_mismatches": 0,
+        "distinct_cell_ids": 6,
+        "unexpected_labels": []
+      },
+      {
+        "file": "Screen20247_LJP-10.xls",
+        "rows": 13356,
+        "comparator_id_rows": 2226,
+        "label_mismatches": 0,
+        "distinct_cell_ids": 6,
+        "unexpected_labels": []
+      },
+      {
+        "file": "Screen20248_LJP-11.xls",
+        "rows": 4140,
+        "comparator_id_rows": 690,
+        "label_mismatches": 0,
+        "distinct_cell_ids": 6,
+        "unexpected_labels": []
+      },
+      {
+        "file": "Screen20249_LJP-12.xls",
+        "rows": 4140,
+        "comparator_id_rows": 690,
+        "label_mismatches": 0,
+        "distinct_cell_ids": 6,
+        "unexpected_labels": []
+      },
+      {
+        "file": "Screen20250_LJP-13.xls",
+        "rows": 4140,
+        "comparator_id_rows": 690,
+        "label_mismatches": 0,
+        "distinct_cell_ids": 6,
+        "unexpected_labels": []
+      },
+      {
+        "file": "Screen20251_LJP-14.xls",
+        "rows": 4140,
+        "comparator_id_rows": 690,
+        "label_mismatches": 1,
+        "distinct_cell_ids": 6,
+        "unexpected_labels": [
+          "KBR3"
+        ]
+      }
+    ],
+    "comparator_id": "50583-7",
+    "comparator_label": "MCF10A",
+    "comparator_rows": 9438,
+    "label_mismatches": 1
+  },
+  "limitations": "Retrospective eligibility uses future coverage; QC threshold chosen after prior failure. No new fit, corrected counts, therapeutic comparison, independent genomic validation or clinical inference."
+}
