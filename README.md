@@ -17,3 +17,13 @@ Download GDSC2 fitted dose response and independently measured cell-line express
 python -m oncogenesis --gdsc data/gdsc2.xlsx --features data/features.csv --out results/real
 ```
 Real drug-response training is pending. Synthetic fixtures are solely for software tests, never scientific evidence. See [mission](docs/mission.md) and [protocol](docs/protocol.md).
+
+## Audit diagnostic exports
+
+After reproducing the diagnostic benchmark, run:
+
+```bash
+python -m oncogenesis.audit_diagnosis results/diagnosis/out_of_fold_predictions.csv
+```
+
+The audit checks sample coverage, fold labels and valid probabilities, then reports fixed-bin descriptive calibration. It cannot prove absence of training leakage, independent cohort generalization, clinical calibration or suitability for treatment decisions. Synthetic unit-test fixtures are not scientific evidence.
